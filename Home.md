@@ -10,10 +10,10 @@ These boards feature high-performance sensing and analog signal chain technologi
 | AnalogMAX-DAQ2 | Data acquisition system-featuring the ADAQ7980 16-bit, 1 MSPS μModule® for a wide range of precision measurement applications |
 | AnalogMax-DAQ3 | Data acquisition solution featuring the ADAQ4003, 18-bit, 2 MSPS μModule®, ideal for a wide range of precision measurement applications |
 <p align="center">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/AnalogMAX_01.png" width="250">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/DAQ1.png" width="250">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/DAQ2.png" width="250">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/DAQ3.jpg" width="250">
+<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/AnalogMAX_01.png" width="200">
+<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/DAQ1.png" width="200">
+<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/DAQ2.png" width="200">
+<img src="https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/DAQ3.jpg" width="200">
 
 ### The Arrow AnalogMax family of products is described in the following Wiki pages:
 - [AnalogMAX-01]()
