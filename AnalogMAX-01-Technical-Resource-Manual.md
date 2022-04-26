@@ -28,7 +28,7 @@ Refer to [http://trenz.org/analogmax-info]() for the current online version of t
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/TEI0010_TRM_BD.png)
 
-## Main Components
+### Main Components
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/raw/master/images/TEI0010_TRM_main_components.png)
 
@@ -75,4 +75,23 @@ To get started with TEI0010 board, some basic signals are essential and are desc
 | Configuration DONE indicator | Red LED D10 | CONF_DONE | MAX10 FPGA U1, bank 8, pin C5 | indicating FPGA configuration completed | OFF: configuration completed, ON: FPGA not configured |
 | Reset Push button | S1 | RESET | MAX10 FPGA U1, bank 8, pin E7 | low active logic | - |
 | User Push button | S2	| USER_BTN | MAX10 FPGA U1, bank 8, pin E6 | low active logic | available to user |
+
+#### Table control
+
+### Boot Process
+
+The FPGA configuration for Intel® MAX® 10 FPGAs can be stored through JTAG interface (using a POF file) on the FPGA itself since the Intel® MAX® 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the MAX10 non-volatile CFM memory when the board is powered up.
+
+To configure the FPGA directly, the JTAG interface can be used to configure the FPGA SRAM (using a SOF file), then the configuration is lost after power off.
+
+## Signals, Interfaces and Pins
+
+### I/Os on Pin Headers and Connectors
+
+I/O signals of the FPGA SoC's I/O banks connected to the board's pin headers and connectors:
+
+| Bank | Connector Designator | I/O Signal Count | Bank Voltage	| Notes |
+| --- | --- | --- | --- | --- |
+| 2 | J1 | 4 I/O's | 3.3V | - |
+|  | J6 | 8 I/O's |  | Pmod connector |
 
