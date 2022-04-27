@@ -90,8 +90,53 @@ To configure the FPGA directly, the JTAG interface can be used to configure the 
 
 I/O signals of the FPGA SoC's I/O banks connected to the board's pin headers and connectors:
 
-| Bank | Connector Designator | I/O Signal Count | Bank Voltage	| Notes |
-| --- | --- | --- | --- | --- |
-| 2 | J1 | 4 I/O's | 3.3V | - |
-|  | J6 | 8 I/O's |  | Pmod connector |
+<table>
+<tr>
+<th>Bank</th>
+<th>Connector Designator</th>
+<th>I/O Signal Count</th>
+<th>Bank Voltage</th>
+<th>Notes</th>
+</tr>
+<tr>
+<td rowspan=2>2</td>
+<td>J1</td>
+<td>4 I/O's</td>
+<td rowspan=2>3.3V</td>
+<td>-</td>
+</tr>
+<tr>
+<td>J6</td>
+<td>8 I/O's</td>
+<td>Pmod connector</td>
+</tr>
+<tr>
+<td rowspan=2>5</td>
+<td>J1</td>
+<td>2 I/O's</td>
+<td rowspan=2>3.3V</td>
+<td>-</td>
+</tr>
+<tr>
+<td>J2</td>
+<td>9 I/O's</td>
+<td>2 I/O's of bank 5 can be pulled-up to 3.3V (4K7 resistors)</td>
+</tr>
+<tr>
+<td rowspan=2>1B</td>
+<td>J4</td>
+<td>JTAG interface and 'JTAGEN' signal (5 I/O's)</td>
+<td rowspan=2>3.3V</td>
+<td>JTAG enable signal (JTAGEN) on pin J4-2, switch between user I/O pins and JTAG pin functions</td>
+</tr>
+<tr>
+<td>J3</td>
+<td>1 I/O's</td>
+<td>-</td>
+</tr>
+</table>
 
+
+#### Table: General overview of single ended I/O's on board headers
+
+### JTAG Interface
