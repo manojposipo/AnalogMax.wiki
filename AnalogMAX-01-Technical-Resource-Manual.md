@@ -140,3 +140,27 @@ I/O signals of the FPGA SoC's I/O banks connected to the board's pin headers and
 #### Table: General overview of single ended I/O's on board headers
 
 ### JTAG Interface
+
+Primary JTAG access to the FPGA SoC device U1 is provided through Micro USB2 B connector J9. The JTAG interface is created by the FTDI FT2232H USB2 to JTAG/UART adapter IC U3.
+
+Optionally 1x6 male pin header J4 can be fitted on board for access to the JTAG interface between FTDI and FPGA on board. The pin assignment of header J4 is shown on table below:
+
+| JTAG Signal | Pin on Header J4 | Note |
+| --- | --- | --- |
+| TMSTCK | 3 | - |
+| TDI | 5 | - |
+| TDO | 4 | - |
+| TMS | 6 | - | 
+| JTAGEN | 2 | leave open for normal operation |
+
+
+#### Table: Optional JTAG pin header
+
+### Micro-USB2 Connector
+
+The Micro-USB2 connector J9 provides an interface to access the UART and JTAG functions via FTDI FT2232 chip. The use of this feature requires that USB driver is installed on your host PC.
+
+### FPGA I/O banks
+
+Table below contains the signals and interfaces of the FPGA banks connected to pins and peripherals of the board:
+
